@@ -1,16 +1,16 @@
 [versions]
 agp = "9.5.3"
 glance-wear-tiles = "1.0.0-alpha05"
-guava = "33.0.0-android"
-kotlin = "2.2.10"
-androidx-corektx = "1.13.1"
-play-services-wearable = "18.2.0"
+guava = "33.8.0-android"
+kotlin = "2.5.0"
+androidx-corektx = "1.19.1"
+play-services-wearable = "20.0.1"
 androidx-wear-compose = "1.4.0"
 androidx-compose-bom = "2024.10.00"
-androidx-lifecycle-compose = "2.8.6"
-androidx-activity-compose = "1.9.3"
-androidxDataStore = "1.1.1"
-org-jetbrains-kotlinx = "1.8.1"
+androidx-lifecycle-compose = "2.11.1"
+androidx-activity-compose = "1.13.0"
+androidxDataStore = "1.3.0"
+org-jetbrains-kotlinx = "1.11.0"
 
 [libraries]
 androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "androidx-corektx" }

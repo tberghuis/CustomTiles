@@ -5,7 +5,11 @@ plugins {
 
 android {
   namespace = "dev.tberghuis.customtiles"
-  compileSdk = 34
+  compileSdk {
+    version = release(37) {
+      minorApiLevel = 1
+    }
+  }
 
   defaultConfig {
     applicationId = "dev.tberghuis.customtiles"
@@ -24,10 +28,10 @@ android {
       proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
     }
   }
-  compileOptions {
-    sourceCompatibility = JavaVersion.VERSION_1_8
-    targetCompatibility = JavaVersion.VERSION_1_8
-  }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_11
+        targetCompatibility = JavaVersion.VERSION_11
+    }
   buildFeatures {
     compose = true
     buildConfig = true
@@ -39,12 +43,12 @@ android {
   }
 }
 
-kotlin {
-  compilerOptions {
-    jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_1_8
-    freeCompilerArgs.add("-opt-in=kotlin.RequiresOptIn")
-  }
-}
+//kotlin {
+//  compilerOptions {
+//    jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_1_8
+//    freeCompilerArgs.add("-opt-in=kotlin.RequiresOptIn")
+//  }
+//}
 
 dependencies {
   val composeBom = platform(libs.androidx.compose.bom)
