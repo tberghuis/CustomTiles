@@ -1,8 +1,8 @@
 [versions]
-agp = "8.13.2"
+agp = "9.5.3"
 glance-wear-tiles = "1.0.0-alpha05"
 guava = "33.0.0-android"
-kotlin = "2.0.20"
+kotlin = "2.2.10"
 androidx-corektx = "1.13.1"
 play-services-wearable = "18.2.0"
 androidx-wear-compose = "1.4.0"
